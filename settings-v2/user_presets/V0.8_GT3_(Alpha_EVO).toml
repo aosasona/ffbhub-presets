@@ -1,0 +1,146 @@
+app_version = '0.8.064'
+game_id = 'lmu'
+name = 'V0.8 GT3 (Alpha EVO)'
+
+[Advanced]
+car_motion_response = 0
+force_response = 0
+gyro_gain = 0.20000000298023224
+gyro_smoothing = 0.014999999664723873
+rest_api_enabled = true
+rest_api_port = 6397
+soft_lock_damping = 0.5
+soft_lock_enabled = true
+soft_lock_stiffness = 20.0
+speed_gate_lower = 1.0
+speed_gate_upper = 5.0
+stationary_damping = 0.15000003576278687
+texture_response = 0
+understeer_softens_cornering_feel = false
+
+[Braking]
+abs_freq = 10.0
+abs_gain = 0.03400000184774399
+abs_pulse_enabled = false
+lockup_curve = 1.0
+lockup_enabled = true
+lockup_full_pct = 30.0
+lockup_gain = 0.05734198912978172
+lockup_kerb_calming = 0.10000000149011612
+lockup_pitch = 0.699999988079071
+lockup_rear_boost = 1.5
+lockup_start_pct = 10.0
+
+[FrontAxle]
+center_feel = 0.05597612261772156
+center_feel_fade_end = 2.0
+center_feel_fade_start = 0.5
+center_feel_range = 0.02500000037252903
+game_force_only = false
+ingame_ffb_gain = 1.0
+steering_force_response = 0
+steering_shaft_gain = 1.0
+steering_smoothness = 0.004999999888241291
+torque_source = 0
+understeer_curve = 1.0
+understeer_effect = 0.1599999964237213
+
+[General]
+authored_wheelbase_nm = 12.0
+car_strength_nm = 22.5
+gain = 0.6999999284744263
+min_force = 0.0
+profile_format = 2
+self_adjusting_strength = false
+self_adjusting_tyre_feel = false
+steering_scale_mode = 'share'
+strength_margin_pct = 1.0
+target_rim_nm = 12.119999885559082
+target_rim_share = 1.0099999904632568
+
+[GripFeel]
+braking_grip_peak = 0.11999999731779099
+cornering_grip_peak = 0.10000000149011612
+grip_adapt = 0.10000000149011612
+grip_load_aware = true
+grip_quickness = 0.004999999888241291
+grip_signal_smoothness = 9.999999747378752e-05
+grip_smoothness = 0.05000000074505806
+weight_shift_smoothness = 0.0
+
+[GripLimitDetection]
+enabled = false
+limit_bump_guard = 50.0
+limit_certainty_enabled = true
+limit_certainty_rate = 0.10000000149011612
+limit_high = -2.0
+limit_low = -0.30000001192092896
+limit_onset = 0.019999999552965164
+limit_recovery = 5.0
+limit_response = 15
+limit_sensitivity = 0.5
+limit_smoothness = 0.03999999910593033
+limit_steering_sensitivity = 0.5
+limit_use_steering_feel = true
+
+[RearAxle]
+braking_kick = 0.01593625359237194
+braking_kick_curve = 1.0
+braking_kick_sensitivity = 1.0
+braking_kick_snap = 0.0
+braking_kick_threshold = 1.0
+cornering_feel = 0.06653386354446411
+cornering_feel_range = 1.0
+cornering_feel_slide_boost = 0.20000000298023224
+cornering_feel_smoothness = 0.0
+kerb_calming = 0.07000000029802322
+power_kick = 0.04980079457163811
+power_kick_curve = 0.5199999809265137
+power_kick_snap = 0.0
+power_kick_threshold = 0.21000000834465027
+power_kick_wheelspin_start = 0.07999999821186066
+rear_align_effect = 0.025896413251757622
+rotation_kick = 0.027888445183634758
+rotation_kick_smoothness = 0.0010000000474974513
+rotation_kick_threshold = 1.0299999713897705
+shake_guard = false
+shake_guard_strength = 1.0
+
+[Safety]
+gain_reduction = 0.699999988079071
+jolt_guard = 500.0
+jolt_guard_instant = 1500.0
+recovery_ramp_time = 1.0
+safety_duration = 0.0
+safety_smoothing = 0.20100000500679016
+stutter_safety_enabled = true
+stutter_threshold = 1.749999761581421
+
+[Vibration]
+bottoming_enabled = true
+bottoming_gain = 0.10000000149011612
+bottoming_style = 0
+direction_change_full_weight_deg = 1.0
+road_enabled = true
+road_gain = 0.001361000002361834
+road_smoothing = 0.007000000216066837
+scrub_drag_gain = 0.009960159659385681
+slide_damping = 0.05000000074505806
+slide_enabled = false
+slide_freq = 3.049999952316284
+slide_gain = 0.004604500252753496
+spin_enabled = true
+spin_force_reduction = 0.25200000405311584
+spin_gain = 0.17881499230861664
+spin_pitch = 1.0
+vibration_gain = 0.9399999976158142
+vibration_load_limit = 1.590000033378601
+
+[WeightFeel]
+brake_feel = 0.18000000715255737
+brake_feel_curve = 1
+brake_feel_keep_weight_accelerating = true
+brake_feel_onset = 0.0
+brake_feel_smoothness = 0.0
+cornering_weight = 0.05000000074505806
+cornering_weight_curve = 0
